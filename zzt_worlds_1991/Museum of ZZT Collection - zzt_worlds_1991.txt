@@ -1,0 +1,51 @@
+T H E   M U S E U M   O F   Z Z T   P R E S E N T S
+
+A compiliation of all ZZT worlds released in 1991 hosted on the Museum of ZZT.
+
+To run:
+- Download ZZT v3.2 from https://museumofzzt.com/file/view/zzt/
+- Extract ZZT and any worlds you wish you play into a directory
+- Download the latest version of Zeta from https://zeta.asie.pl
+- Extract Zeta into the directory containing ZZT and your ZZT worlds
+- Run zeta86.exe and configure ZZT (You'll likely want "K"eyboard and "C"olor)
+- Press W to bring up the world list and ENTER to select a world
+- Press P to play!
+
+For more detailed set up instructions, please refer to
+https://museumofzzt.com/zzt/
+
+Additional setup may be required for some worlds.
+
+27 files are included in this compilation:
+
+1991 (approx.) "Mystery Manor" by Alan R. Zeman [manor.zip]
+1991-01-15 "ZZT v2.0 (Registered)" by Tim Sweeney [ZZT20R.zip]
+1991-01-15 "ZZT v2.0 (Shareware)" by Tim Sweeney [ZZT20.zip]
+1991-06-10 "ZZT v3.0 (Shareware)" by Tim Sweeney [ZZT30.zip]
+1991-07-02 "ZZT v3.0 - Disk Image And Contents" by Tim Sweeney [ZZT30R-disk.zip]
+1991-07-03 "The Crypt" by Adam Rixey [Crypt.zip]
+1991-07-25 "Coolzap Part: 1" by Darren Hewer [COOLZAP.ZIP]
+1991-07-25 "The Great Co-Co Caves of Bratha (1991-07-25)" by Darren Hewer [BRATHA-JUL-25.ZIP]
+1991-07-25 "Outskirts of Zweldronia! (Project Dump)" by Matthew Charlap [ZWLDRON1.ZIP]
+1991-08-15 "The Great Co-Co Caves of Bratha" by Bobo [bratha.zip]
+1991-08-15 "Phil's Town Part 1" by Unknown [philtown.zip]
+1991-08-29 "The World of Fun" by Jeff Hanson [FUNZZT.ZIP]
+1991-09-14 "ZZT v3.1 (September 1991, Registered)" by Tim Sweeney [zzt31sep.zip]
+1991-10-04 "Worlds of ZZT v3.56" by Stuart Hardwick, Tim Sweeney [wozzt356.zip]
+1991-10-08 "Portal of ZZT" by Jeffrey Scanlon Jr. [portalz.zip]
+1991-10-15 "Raymbo" by Robert Huerto, Robert Pena [RAYMBO.ZIP]
+1991-11-02 "ZZT v3.1 (November 1991, Registered)" by Tim Sweeney [zzt31r-nov91.zip]
+1991-11-02 "ZZT v3.1 (Shareware)" by Tim Sweeney [ZZT31.zip]
+1991-11-05 "Cowhead" by Robert Huerto, Robert Pena [cowhead.zip]
+1991-11-08 "Looneytown" by Craig Kapp [looney.zip]
+1991-11-09 "Smiley Guy" by Al Payne [Smiley.zip]
+1991-11-16 "Inn of the Cow" by Jay Shapiro, Nancy Babyak [cow.zip]
+1991-11-29 "The Quest For The Jewled Amulet" by Alexander Hristov [JEWLED.ZIP]
+1991-12-01 "Bumbling Adventure" by Super Geek [THECITY.ZIP]
+1991-12-01 "Super Geek's Bumbling Adventure Part 1: The City" by Darren Hewer [superg.zip]
+1991-12-12 "The Lost Crown (1991-12-12)" by Chris Lane [LOSCROWN.ZIP]
+1991-12-29 "The Stolen Gems" by James Holub [gems.zip]
+
+This text file was automatically generated on June 22, 2026, 8:30 a.m. (UTC).
+
+- https://museumofzzt.com -
